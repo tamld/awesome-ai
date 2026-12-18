@@ -107,6 +107,7 @@
 | 51  | Gensbot       | Custom printed merchandise using AI          | 🆓/💰      | [Gensbot](https://gensbot.com)           |
 | 52  | PlantPhotoAI  | Free AI-generated plant images               | 🆓        | [PlantPhotoAI](https://plantphotoai.com) |
 | 93  | Stunna        | Mobile AI photo editing with camera-inspired looks, lighting edits and pose guides | 🆓/💰 | [Stunna](https://stunna-app.com) |
+| 100 | SpokesX       | AI spokesperson video workspace with reusable brand actors, review workflow and 17 free browser video tools | 💰 | [SpokesX](https://www.spokesx.com) |
 
 ### 🎨 Graphic Design
 
