@@ -188,5 +188,6 @@
 | 97  | LangGraph                      | Stateful multi-actor agent orchestration framework.                         | 🆓/💰      | [LangGraph](https://github.com/langchain-ai/langgraph)        |
 | 98  | OpenHands                      | Open-source platform for AI software development agents.                    | 🆓        | [OpenHands](https://github.com/All-Hands-AI/OpenHands)        |
 | 99  | Cursor                         | AI-first code editor with multi-file agentic editing.                       | 🆓/💰      | [Cursor](https://cursor.com)                                  |
+| 100 | HealthVietnam                  | Free browser-private clinical calculators (60), 52 health quizzes, 134,700+ facilities, 5 SKILL.md skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`, Zero-PHI). | 🆓        | [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com) |
 
 *Note: This list showcases a broad selection of AI tools available today, offering capabilities from generating art to coding assistance, making it a comprehensive resource for those looking to integrate AI into their workflow.*
